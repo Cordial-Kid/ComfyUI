@@ -163,7 +163,7 @@ class EntryView {
         Column {
             this.buildTopBar()
 
-            Tabs(barPosition: BarPosition.End) {
+            Tabs(barPosition: BarPosition.End, index: this.currentTabIndex) {
                 TabContent() {
                     HomePage(
                         currentLang: this.currentLang,
